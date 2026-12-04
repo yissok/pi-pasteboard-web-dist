@@ -1,0 +1,30 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/pi-pasteboard-web-dist/releases/a31db4e27cc3de25c1a6c465c8e6765db3e28bd3-47301136377-1",
+  "app": "pi-pasteboard-web",
+  "global": "__sveltekit_1sod9n7",
+  "start": "_app/immutable/entry/start.1_8HN63c.js",
+  "appEntry": "_app/immutable/entry/app.BqPt3BKg.js",
+  "styles": [
+    "https://yissok.github.io/pi-pasteboard-web-dist/releases/a31db4e27cc3de25c1a6c465c8e6765db3e28bd3-47301136377-1/_app/immutable/assets/2.F412zME_.css"
+  ],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/pi-pasteboard-web-dist/releases/a31db4e27cc3de25c1a6c465c8e6765db3e28bd3-47301136377-1/_app/immutable/entry/start.1_8HN63c.js",
+    "https://yissok.github.io/pi-pasteboard-web-dist/releases/a31db4e27cc3de25c1a6c465c8e6765db3e28bd3-47301136377-1/_app/immutable/chunks/BYuL5C1m.js",
+    "https://yissok.github.io/pi-pasteboard-web-dist/releases/a31db4e27cc3de25c1a6c465c8e6765db3e28bd3-47301136377-1/_app/immutable/chunks/EJh6seTH.js",
+    "https://yissok.github.io/pi-pasteboard-web-dist/releases/a31db4e27cc3de25c1a6c465c8e6765db3e28bd3-47301136377-1/_app/immutable/chunks/B8ru9aJB.js",
+    "https://yissok.github.io/pi-pasteboard-web-dist/releases/a31db4e27cc3de25c1a6c465c8e6765db3e28bd3-47301136377-1/_app/immutable/entry/app.BqPt3BKg.js",
+    "https://yissok.github.io/pi-pasteboard-web-dist/releases/a31db4e27cc3de25c1a6c465c8e6765db3e28bd3-47301136377-1/_app/immutable/chunks/Hk2QQ2Y2.js",
+    "https://yissok.github.io/pi-pasteboard-web-dist/releases/a31db4e27cc3de25c1a6c465c8e6765db3e28bd3-47301136377-1/_app/immutable/chunks/Z_TxRnP3.js",
+    "https://yissok.github.io/pi-pasteboard-web-dist/releases/a31db4e27cc3de25c1a6c465c8e6765db3e28bd3-47301136377-1/_app/immutable/chunks/B-BaKQST.js",
+    "https://yissok.github.io/pi-pasteboard-web-dist/releases/a31db4e27cc3de25c1a6c465c8e6765db3e28bd3-47301136377-1/_app/immutable/chunks/B4T52qYu.js",
+    "https://yissok.github.io/pi-pasteboard-web-dist/releases/a31db4e27cc3de25c1a6c465c8e6765db3e28bd3-47301136377-1/_app/immutable/nodes/0.Ba_VGX_s.js",
+    "https://yissok.github.io/pi-pasteboard-web-dist/releases/a31db4e27cc3de25c1a6c465c8e6765db3e28bd3-47301136377-1/_app/immutable/nodes/2.COrFuqSN.js"
+  ],
+  "social": {
+    "title": "Pasteboard",
+    "description": "One shared text field across your Mac, iPhone, and browser."
+  },
+  "viewport": "width=device-width, initial-scale=1"
+}
